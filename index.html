@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Lista de Tarefas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Minha Lista de Tarefas 🌷</h1>
+
+        <p class="subtitulo">
+            Organize seu dia com carinho!
+        </p>
+
+        <div class="area-adicionar">
+
+            <input
+                type="text"
+                id="entradaTarefa"
+                placeholder="Digite uma nova tarefa..."
+            >
+
+            <button id="adicionarTarefa">
+                Adicionar
+            </button>
+
+        </div>
+
+        <div class="filtros">
+
+            <button class="filtro ativo" data-filtro="todas">
+                Todas
+            </button>
+
+            <button class="filtro" data-filtro="pendentes">
+                Pendentes
+            </button>
+
+            <button class="filtro" data-filtro="concluidas">
+                Concluídas
+            </button>
+
+        </div>
+
+        <ul id="listaTarefas"></ul>
+
+        <p id="contador">
+            Tarefas pendentes: 0
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
